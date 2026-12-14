@@ -1,82 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f5efff;
-    color: #35204f;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f5efff;
+  color: #35204f;
 }
 
 .cabecalho {
-    background: linear-gradient(135deg, #6f35b5, #a678e2);
-    color: white;
-    text-align: center;
-    padding: 50px 20px;
+  background: linear-gradient(135deg, #6f35b5, #a678e2);
+  color: white;
+  text-align: center;
+  padding: 52px 20px 46px;
+}
+
+.destaque {
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
 
 .cabecalho h1 {
-    font-size: 36px;
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 2.7rem);
+}
+
+.subtitulo {
+  margin: 8px 0 0;
+  font-size: 1.1rem;
 }
 
 nav {
-    margin-top: 25px;
+  margin-top: 26px;
 }
 
 nav a {
-    display: inline-block;
-    margin: 6px;
-    padding: 12px 18px;
-    background-color: white;
-    color: #6f35b5;
-    text-decoration: none;
-    border-radius: 25px;
-    font-weight: bold;
+  display: inline-block;
+  margin: 6px;
+  padding: 11px 18px;
+  background-color: white;
+  color: #6f35b5;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+nav a:hover {
+  background-color: #eee2ff;
+  transform: translateY(-2px);
 }
 
 main {
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 0 20px;
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 20px;
 }
 
 section {
-    background-color: white;
-    margin-bottom: 25px;
-    padding: 25px;
-    border-radius: 16px;
-    box-shadow: 0 4px 12px #d9c9ed;
+  background-color: white;
+  margin-bottom: 25px;
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #d9c9ed;
 }
 
 h2 {
-    color: #6f35b5;
+  margin-top: 0;
+  color: #6f35b5;
+}
+
+.introducao-secao {
+  margin-top: -8px;
+}
+
+.lista-projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
 }
 
 .cartao {
-    background-color: #f5efff;
-    padding: 20px;
-    border-radius: 12px;
-    margin-top: 15px;
+  background-color: #f5efff;
+  padding: 22px;
+  border: 1px solid #e7dafa;
+  border-radius: 12px;
+}
+
+.cartao h3 {
+  margin: 8px 0;
+  color: #54278c;
 }
 
 .icone-projeto {
-    font-size: 35px;
+  font-size: 35px;
 }
 
 .etiqueta {
-    display: inline-block;
-    background-color: #e3d2ff;
-    color: #54278c;
-    padding: 6px 10px;
-    border-radius: 15px;
-    margin: 4px;
-    font-size: 13px;
+  display: inline-block;
+  background-color: #e3d2ff;
+  color: #54278c;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin: 4px 3px 4px 0;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.link-projeto {
+  margin: 18px 0 0;
+}
+
+.link-projeto a {
+  display: inline-block;
+  background-color: #6f35b5;
+  color: white;
+  padding: 9px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-projeto a:hover {
+  background-color: #54278c;
 }
 
 a {
-    color: #6f35b5;
+  color: #6f35b5;
 }
 
 footer {
-    background-color: #35204f;
-    color: white;
-    text-align: center;
+  background-color: #35204f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .cabecalho {
+    padding: 40px 14px;
+  }
+
+  nav a {
+    padding: 9px 12px;
+    font-size: 0.9rem;
+  }
+
+  section {
     padding: 20px;
+  }
 }
