@@ -1,24 +1,30 @@
-# Portfólio da Jamilly
 
-Portfólio pessoal desenvolvido durante os estudos de Desenvolvimento Front-end no Programa Trilhas.
 
-## Sobre o projeto
+# 💻 Meu Primeiro Projeto
 
-O site apresenta uma breve descrição sobre a estudante e reúne projetos desenvolvidos durante a formação.
+Este foi um dos meus primeiros projetos desenvolvidos durante minha jornada de aprendizagem em Desenvolvimento Front-end.
 
-## Projetos apresentados
+## 🎯 Objetivo
 
-- **Meu primeiro site:** primeira página criada durante os estudos.
-- **Formulário com Validação:** projeto desenvolvido no Desafio 2 do Programa Trilhas.
-  - Acesse: https://wander3251.github.io/formulario-validacao/
+Colocar em prática os primeiros conhecimentos de desenvolvimento web e aprender a construir uma página utilizando HTML e CSS.
 
-## Tecnologias
+## 🛠️ Tecnologias utilizadas
 
-- HTML5
-- CSS3
-- JavaScript (utilizado no projeto Formulário com Validação)
+- HTML
+- CSS
 
-## Acesso ao portfólio
+## 📚 O que aprendi
 
-Publicado pelo GitHub Pages:
-https://jamillybarbosa683.github.io/Meu-primeiro-projeto/
+- Criar a estrutura de uma página HTML.
+- Organizar conteúdos utilizando elementos HTML.
+- Aplicar estilos com CSS.
+- Desenvolver uma página para a web.
+
+## 🌐 Projeto publicado
+
+[Acessar Meu Primeiro Projeto](https://jamillybarbosa683.github.io/Meu-primeiro-projeto/)
+
+## 👩‍💻 Desenvolvido por
+
+Jamilly Barbosa  
+Programa Trilhas – Desenvolvimento Front-end
